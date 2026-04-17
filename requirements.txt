@@ -1,0 +1,8 @@
+pyspark
+prophet
+scikit-learn
+pandas
+numpy
+matplotlib
+fastapi
+uvicorn

@@ -1,0 +1,417 @@
+fecha,producto,descuento_pct
+2022-04-14,Leche entera 1L,10
+2022-04-15,Leche entera 1L,10
+2022-04-16,Leche entera 1L,10
+2022-04-17,Leche entera 1L,10
+2022-04-18,Leche entera 1L,10
+2024-02-01,Leche entera 1L,30
+2024-02-02,Leche entera 1L,30
+2024-02-03,Leche entera 1L,30
+2024-02-04,Leche entera 1L,30
+2024-02-05,Leche entera 1L,30
+2024-02-06,Leche entera 1L,30
+2024-02-07,Leche entera 1L,30
+2024-09-25,Leche entera 1L,25
+2024-09-26,Leche entera 1L,25
+2024-09-27,Leche entera 1L,25
+2023-06-01,Leche entera 1L,30
+2023-06-02,Leche entera 1L,30
+2023-06-03,Leche entera 1L,30
+2022-06-13,Leche entera 1L,20
+2022-06-14,Leche entera 1L,20
+2022-06-15,Leche entera 1L,20
+2022-06-16,Leche entera 1L,20
+2022-06-17,Leche entera 1L,20
+2022-03-05,Leche entera 1L,30
+2022-03-06,Leche entera 1L,30
+2022-03-07,Leche entera 1L,30
+2022-03-08,Leche entera 1L,30
+2022-03-09,Leche entera 1L,30
+2022-03-10,Leche entera 1L,30
+2022-03-11,Leche entera 1L,30
+2022-09-24,Pan de molde,30
+2022-09-25,Pan de molde,30
+2022-09-26,Pan de molde,30
+2022-09-27,Pan de molde,30
+2022-09-28,Pan de molde,30
+2022-09-03,Pan de molde,20
+2022-09-04,Pan de molde,20
+2022-09-05,Pan de molde,20
+2023-04-21,Pan de molde,10
+2023-04-22,Pan de molde,10
+2023-04-23,Pan de molde,10
+2024-11-09,Pan de molde,15
+2024-11-10,Pan de molde,15
+2024-11-11,Pan de molde,15
+2024-06-01,Pan de molde,15
+2024-06-02,Pan de molde,15
+2024-06-03,Pan de molde,15
+2024-06-04,Pan de molde,15
+2024-06-05,Pan de molde,15
+2024-06-06,Pan de molde,15
+2024-06-07,Pan de molde,15
+2023-09-12,Pan de molde,25
+2023-09-13,Pan de molde,25
+2023-09-14,Pan de molde,25
+2023-09-15,Pan de molde,25
+2023-09-16,Pan de molde,25
+2023-09-17,Pan de molde,25
+2023-09-18,Pan de molde,25
+2023-09-19,Pan de molde,25
+2023-09-20,Pan de molde,25
+2023-09-21,Pan de molde,25
+2023-09-22,Pan de molde,25
+2023-09-23,Pan de molde,25
+2023-09-24,Pan de molde,25
+2023-09-25,Pan de molde,25
+2024-05-13,Pan de molde,15
+2024-05-14,Pan de molde,15
+2024-05-15,Pan de molde,15
+2024-05-16,Pan de molde,15
+2024-05-17,Pan de molde,15
+2023-02-11,Agua mineral 1.5L,20
+2023-02-12,Agua mineral 1.5L,20
+2023-02-13,Agua mineral 1.5L,20
+2023-02-14,Agua mineral 1.5L,20
+2023-02-15,Agua mineral 1.5L,20
+2023-02-16,Agua mineral 1.5L,20
+2023-02-17,Agua mineral 1.5L,20
+2023-12-16,Agua mineral 1.5L,10
+2023-12-17,Agua mineral 1.5L,10
+2023-12-18,Agua mineral 1.5L,10
+2023-12-19,Agua mineral 1.5L,10
+2023-12-20,Agua mineral 1.5L,10
+2023-12-21,Agua mineral 1.5L,10
+2023-12-22,Agua mineral 1.5L,10
+2023-12-23,Agua mineral 1.5L,10
+2023-12-24,Agua mineral 1.5L,10
+2023-12-25,Agua mineral 1.5L,10
+2023-12-26,Agua mineral 1.5L,10
+2023-12-27,Agua mineral 1.5L,10
+2023-12-28,Agua mineral 1.5L,10
+2023-12-29,Agua mineral 1.5L,10
+2023-05-14,Agua mineral 1.5L,10
+2023-05-15,Agua mineral 1.5L,10
+2023-05-16,Agua mineral 1.5L,10
+2023-05-17,Agua mineral 1.5L,10
+2023-05-18,Agua mineral 1.5L,10
+2024-08-31,Agua mineral 1.5L,15
+2024-09-01,Agua mineral 1.5L,15
+2024-09-02,Agua mineral 1.5L,15
+2024-09-03,Agua mineral 1.5L,15
+2024-09-04,Agua mineral 1.5L,15
+2024-09-05,Agua mineral 1.5L,15
+2024-09-06,Agua mineral 1.5L,15
+2023-08-27,Agua mineral 1.5L,25
+2023-08-28,Agua mineral 1.5L,25
+2023-08-29,Agua mineral 1.5L,25
+2023-08-30,Agua mineral 1.5L,25
+2023-08-31,Agua mineral 1.5L,25
+2023-09-01,Agua mineral 1.5L,25
+2023-09-02,Agua mineral 1.5L,25
+2024-06-21,Agua mineral 1.5L,20
+2024-06-22,Agua mineral 1.5L,20
+2024-06-23,Agua mineral 1.5L,20
+2024-12-07,Agua mineral 1.5L,10
+2024-12-08,Agua mineral 1.5L,10
+2024-12-09,Agua mineral 1.5L,10
+2024-12-10,Agua mineral 1.5L,10
+2024-12-11,Agua mineral 1.5L,10
+2024-12-12,Agua mineral 1.5L,10
+2024-12-13,Agua mineral 1.5L,10
+2022-04-26,Agua mineral 1.5L,10
+2022-04-27,Agua mineral 1.5L,10
+2022-04-28,Agua mineral 1.5L,10
+2022-12-03,Agua mineral 1.5L,10
+2022-12-04,Agua mineral 1.5L,10
+2022-12-05,Agua mineral 1.5L,10
+2023-03-19,Cerveza pack 6,30
+2023-03-20,Cerveza pack 6,30
+2023-03-21,Cerveza pack 6,30
+2024-07-31,Cerveza pack 6,30
+2024-08-01,Cerveza pack 6,30
+2024-08-02,Cerveza pack 6,30
+2024-08-03,Cerveza pack 6,30
+2024-08-04,Cerveza pack 6,30
+2022-10-14,Cerveza pack 6,15
+2022-10-15,Cerveza pack 6,15
+2022-10-16,Cerveza pack 6,15
+2022-10-17,Cerveza pack 6,15
+2022-10-18,Cerveza pack 6,15
+2022-10-19,Cerveza pack 6,15
+2022-10-20,Cerveza pack 6,15
+2023-04-25,Cerveza pack 6,30
+2023-04-26,Cerveza pack 6,30
+2023-04-27,Cerveza pack 6,30
+2023-04-28,Cerveza pack 6,30
+2023-04-29,Cerveza pack 6,30
+2023-11-14,Cerveza pack 6,15
+2023-11-15,Cerveza pack 6,15
+2023-11-16,Cerveza pack 6,15
+2023-11-17,Cerveza pack 6,15
+2023-11-18,Cerveza pack 6,15
+2023-11-19,Cerveza pack 6,15
+2023-11-20,Cerveza pack 6,15
+2022-11-16,Cerveza pack 6,30
+2022-11-17,Cerveza pack 6,30
+2022-11-18,Cerveza pack 6,30
+2022-11-19,Cerveza pack 6,30
+2022-11-20,Cerveza pack 6,30
+2022-07-13,Cerveza pack 6,20
+2022-07-14,Cerveza pack 6,20
+2022-07-15,Cerveza pack 6,20
+2023-11-27,Cerveza pack 6,10
+2023-11-28,Cerveza pack 6,10
+2023-11-29,Cerveza pack 6,10
+2023-11-30,Cerveza pack 6,10
+2023-12-01,Cerveza pack 6,10
+2022-01-19,Helado vainilla 500ml,15
+2022-01-20,Helado vainilla 500ml,15
+2022-01-21,Helado vainilla 500ml,15
+2022-01-22,Helado vainilla 500ml,15
+2022-01-23,Helado vainilla 500ml,15
+2022-04-23,Helado vainilla 500ml,20
+2022-04-24,Helado vainilla 500ml,20
+2022-04-25,Helado vainilla 500ml,20
+2022-04-26,Helado vainilla 500ml,20
+2022-04-27,Helado vainilla 500ml,20
+2022-04-28,Helado vainilla 500ml,20
+2022-04-29,Helado vainilla 500ml,20
+2022-04-30,Helado vainilla 500ml,20
+2022-05-01,Helado vainilla 500ml,20
+2022-05-02,Helado vainilla 500ml,20
+2022-05-03,Helado vainilla 500ml,20
+2022-05-04,Helado vainilla 500ml,20
+2022-05-05,Helado vainilla 500ml,20
+2022-05-06,Helado vainilla 500ml,20
+2022-01-25,Helado vainilla 500ml,10
+2022-01-26,Helado vainilla 500ml,10
+2022-01-27,Helado vainilla 500ml,10
+2023-10-10,Helado vainilla 500ml,25
+2023-10-11,Helado vainilla 500ml,25
+2023-10-12,Helado vainilla 500ml,25
+2022-07-20,Helado vainilla 500ml,10
+2022-07-21,Helado vainilla 500ml,10
+2022-07-22,Helado vainilla 500ml,10
+2022-07-23,Helado vainilla 500ml,10
+2022-07-24,Helado vainilla 500ml,10
+2022-07-25,Helado vainilla 500ml,10
+2022-07-26,Helado vainilla 500ml,10
+2023-07-01,Helado vainilla 500ml,10
+2023-07-02,Helado vainilla 500ml,10
+2023-07-03,Helado vainilla 500ml,10
+2023-07-04,Helado vainilla 500ml,10
+2023-07-05,Helado vainilla 500ml,10
+2024-03-12,Helado vainilla 500ml,25
+2024-03-13,Helado vainilla 500ml,25
+2024-03-14,Helado vainilla 500ml,25
+2024-03-15,Helado vainilla 500ml,25
+2024-03-16,Helado vainilla 500ml,25
+2023-02-18,Helado vainilla 500ml,20
+2023-02-19,Helado vainilla 500ml,20
+2023-02-20,Helado vainilla 500ml,20
+2023-02-21,Helado vainilla 500ml,20
+2023-02-22,Helado vainilla 500ml,20
+2023-02-23,Helado vainilla 500ml,20
+2023-02-24,Helado vainilla 500ml,20
+2024-06-28,Helado vainilla 500ml,30
+2024-06-29,Helado vainilla 500ml,30
+2024-06-30,Helado vainilla 500ml,30
+2024-07-01,Helado vainilla 500ml,30
+2024-07-02,Helado vainilla 500ml,30
+2024-07-03,Helado vainilla 500ml,30
+2024-07-04,Helado vainilla 500ml,30
+2024-07-05,Helado vainilla 500ml,30
+2024-07-06,Helado vainilla 500ml,30
+2024-07-07,Helado vainilla 500ml,30
+2024-07-08,Helado vainilla 500ml,30
+2024-07-09,Helado vainilla 500ml,30
+2024-07-10,Helado vainilla 500ml,30
+2024-07-11,Helado vainilla 500ml,30
+2022-02-14,Helado vainilla 500ml,20
+2022-02-15,Helado vainilla 500ml,20
+2022-02-16,Helado vainilla 500ml,20
+2022-12-24,Paraguas plegable,15
+2022-12-25,Paraguas plegable,15
+2022-12-26,Paraguas plegable,15
+2022-12-27,Paraguas plegable,15
+2022-12-28,Paraguas plegable,15
+2022-12-29,Paraguas plegable,15
+2022-12-30,Paraguas plegable,15
+2022-12-31,Paraguas plegable,15
+2023-01-01,Paraguas plegable,15
+2023-01-02,Paraguas plegable,15
+2023-01-03,Paraguas plegable,15
+2023-01-04,Paraguas plegable,15
+2023-01-05,Paraguas plegable,15
+2023-01-06,Paraguas plegable,15
+2024-07-24,Paraguas plegable,15
+2024-07-25,Paraguas plegable,15
+2024-07-26,Paraguas plegable,15
+2022-11-20,Paraguas plegable,15
+2022-11-21,Paraguas plegable,15
+2022-11-22,Paraguas plegable,15
+2024-11-02,Paraguas plegable,25
+2024-11-03,Paraguas plegable,25
+2024-11-04,Paraguas plegable,25
+2024-11-05,Paraguas plegable,25
+2024-11-06,Paraguas plegable,25
+2024-11-07,Paraguas plegable,25
+2024-11-08,Paraguas plegable,25
+2024-11-09,Paraguas plegable,25
+2024-11-10,Paraguas plegable,25
+2024-11-11,Paraguas plegable,25
+2024-11-12,Paraguas plegable,25
+2024-11-13,Paraguas plegable,25
+2024-11-14,Paraguas plegable,25
+2024-11-15,Paraguas plegable,25
+2022-10-22,Paraguas plegable,20
+2022-10-23,Paraguas plegable,20
+2022-10-24,Paraguas plegable,20
+2022-10-25,Paraguas plegable,20
+2022-10-26,Paraguas plegable,20
+2022-10-27,Paraguas plegable,20
+2022-10-28,Paraguas plegable,20
+2024-01-03,Paraguas plegable,30
+2024-01-04,Paraguas plegable,30
+2024-01-05,Paraguas plegable,30
+2024-01-06,Paraguas plegable,30
+2024-01-07,Paraguas plegable,30
+2024-01-08,Paraguas plegable,30
+2024-01-09,Paraguas plegable,30
+2022-11-17,Paraguas plegable,10
+2022-11-18,Paraguas plegable,10
+2022-11-19,Paraguas plegable,10
+2023-03-13,Paraguas plegable,30
+2023-03-14,Paraguas plegable,30
+2023-03-15,Paraguas plegable,30
+2024-12-12,Protector solar,10
+2024-12-13,Protector solar,10
+2024-12-14,Protector solar,10
+2024-12-15,Protector solar,10
+2024-12-16,Protector solar,10
+2024-12-17,Protector solar,10
+2023-12-27,Protector solar,10
+2023-12-28,Protector solar,10
+2023-12-29,Protector solar,10
+2023-12-30,Protector solar,10
+2023-12-31,Protector solar,10
+2024-01-01,Protector solar,10
+2024-01-02,Protector solar,10
+2022-07-02,Protector solar,15
+2022-07-03,Protector solar,15
+2022-07-04,Protector solar,15
+2022-07-05,Protector solar,15
+2022-07-06,Protector solar,15
+2022-07-07,Protector solar,15
+2022-07-08,Protector solar,15
+2024-10-30,Protector solar,25
+2024-10-31,Protector solar,25
+2024-11-01,Protector solar,25
+2024-11-02,Protector solar,25
+2024-11-08,Protector solar,25
+2024-11-09,Protector solar,25
+2024-11-10,Protector solar,25
+2024-11-11,Protector solar,25
+2024-11-12,Protector solar,25
+2023-10-22,Protector solar,15
+2023-10-23,Protector solar,15
+2023-10-24,Protector solar,15
+2023-10-25,Protector solar,15
+2023-10-26,Protector solar,15
+2023-10-27,Protector solar,15
+2023-10-28,Protector solar,15
+2023-10-29,Protector solar,15
+2023-10-30,Protector solar,15
+2023-10-31,Protector solar,15
+2023-11-01,Protector solar,15
+2023-11-02,Protector solar,15
+2023-11-03,Protector solar,15
+2023-11-04,Protector solar,15
+2024-11-03,Protector solar,25
+2024-11-04,Protector solar,25
+2024-11-05,Protector solar,25
+2024-11-06,Protector solar,25
+2024-11-07,Protector solar,25
+2024-10-08,Protector solar,25
+2024-10-09,Protector solar,25
+2024-10-10,Protector solar,25
+2024-12-18,Protector solar,15
+2024-12-19,Protector solar,15
+2024-12-20,Protector solar,15
+2024-12-21,Protector solar,15
+2024-12-22,Protector solar,15
+2024-12-23,Protector solar,15
+2024-12-24,Protector solar,15
+2024-04-29,Turron de Jijona,15
+2024-04-30,Turron de Jijona,15
+2024-05-01,Turron de Jijona,15
+2024-05-02,Turron de Jijona,15
+2024-05-03,Turron de Jijona,15
+2024-05-04,Turron de Jijona,15
+2024-05-05,Turron de Jijona,15
+2024-05-06,Turron de Jijona,15
+2024-05-07,Turron de Jijona,15
+2024-05-08,Turron de Jijona,15
+2024-05-09,Turron de Jijona,15
+2024-05-10,Turron de Jijona,15
+2024-05-11,Turron de Jijona,15
+2024-05-12,Turron de Jijona,15
+2024-05-22,Turron de Jijona,10
+2024-05-23,Turron de Jijona,10
+2024-05-24,Turron de Jijona,10
+2024-05-25,Turron de Jijona,10
+2024-05-26,Turron de Jijona,10
+2024-05-27,Turron de Jijona,10
+2024-05-28,Turron de Jijona,10
+2024-05-29,Turron de Jijona,10
+2024-05-30,Turron de Jijona,10
+2024-05-31,Turron de Jijona,10
+2024-06-01,Turron de Jijona,10
+2024-06-02,Turron de Jijona,10
+2024-06-03,Turron de Jijona,10
+2024-06-04,Turron de Jijona,10
+2024-09-17,Turron de Jijona,15
+2024-09-18,Turron de Jijona,15
+2024-09-19,Turron de Jijona,15
+2022-10-21,Turron de Jijona,15
+2022-10-22,Turron de Jijona,15
+2022-10-23,Turron de Jijona,15
+2023-01-25,Turron de Jijona,25
+2023-01-26,Turron de Jijona,25
+2023-01-27,Turron de Jijona,25
+2024-06-07,Turron de Jijona,30
+2024-06-08,Turron de Jijona,30
+2024-06-09,Turron de Jijona,30
+2024-06-10,Turron de Jijona,30
+2024-06-11,Turron de Jijona,30
+2024-06-12,Turron de Jijona,30
+2024-06-13,Turron de Jijona,30
+2024-06-14,Turron de Jijona,30
+2024-06-15,Turron de Jijona,30
+2024-06-16,Turron de Jijona,30
+2024-06-17,Turron de Jijona,30
+2024-06-18,Turron de Jijona,30
+2024-06-19,Turron de Jijona,30
+2024-06-20,Turron de Jijona,30
+2023-10-30,Turron de Jijona,10
+2023-10-31,Turron de Jijona,10
+2023-11-01,Turron de Jijona,10
+2023-11-02,Turron de Jijona,10
+2023-11-03,Turron de Jijona,10
+2023-11-04,Turron de Jijona,10
+2023-11-05,Turron de Jijona,10
+2023-07-31,Turron de Jijona,20
+2023-08-01,Turron de Jijona,20
+2023-08-02,Turron de Jijona,20
+2023-08-03,Turron de Jijona,20
+2023-08-04,Turron de Jijona,20
+2023-08-05,Turron de Jijona,20
+2023-08-06,Turron de Jijona,20
+2022-05-17,Turron de Jijona,15
+2022-05-18,Turron de Jijona,15
+2022-05-19,Turron de Jijona,15
+2022-05-20,Turron de Jijona,15
+2022-05-21,Turron de Jijona,15
+2022-05-22,Turron de Jijona,15
+2022-05-23,Turron de Jijona,15
